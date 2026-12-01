@@ -7,14 +7,13 @@ An open-source, responsive web experience for a global editorial team annual gat
 - A home screen with six experience chapters
 - Presentation mode for a host, with keyboard and on-screen navigation
 - Participant view designed for phones
-- A choice to follow the presentation or browse independently
 - A local contribution wall for proud moments, lessons and shout-outs
 - A closing team credits section
 - Responsive layouts for large screens, tablets and phones
 
 ## Important prototype note
 
-This first version is a front-end prototype. Presentation state is not synchronised across devices. Contributions are stored in the visitor's browser only and are not shared with the host or other participants. There is no login or account requirement.
+This first version is a front-end prototype. Presentation state is not synchronised across devices. The phone preview is a responsive preview within the same app, not a separate participant session. Contributions are stored in the visitor's browser only and are not shared with the host or other participants. There is no login or account requirement. Host-to-participant follow mode, independent participant sessions, QR joining and shared contributions are not implemented yet.
 
 A shared experience will require a backend service and a deployment configuration. Do not enter confidential organisational information or personal information into this public prototype.
 
