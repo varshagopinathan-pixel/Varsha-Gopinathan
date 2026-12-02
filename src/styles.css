@@ -69,3 +69,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .podcast-wave span:nth-child(3n){height:20px}.podcast-wave span:nth-child(4n){height:14px}.podcast-wave span:nth-child(5n){height:25px}
 .podcast-sample{position:absolute;top:22px;right:22px;color:#FFFFFF;font-size:9px;font-weight:800;letter-spacing:.15em}
 @media(max-width:760px){.podcast-section{grid-template-columns:1fr;padding-top:58px;padding-bottom:58px}.podcast-art{min-height:280px}.podcast-meta{gap:7px}}
+
+.podcast-reference{display:inline-flex;align-items:center;gap:8px;margin-top:8px;color:#284181;font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid #00BFDF;padding-bottom:4px}
+.podcast-reference:hover{color:#436AB3}
+.podcast-reference:focus-visible{outline:3px solid #00BFDF;outline-offset:4px}
