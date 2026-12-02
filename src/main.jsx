@@ -201,6 +201,30 @@ function App() {
             <div className="intro-grid"><h2>{t("Look at what we achieved.")}<br/><span>{t("Look at what it took.")}</span></h2><p>{t("And look at what we did together. This experience brings the work, the craft and the people into one place.")}</p></div>
           </section>
 
+          <section className="podcast-section section-wrap" aria-labelledby="podcast-title">
+            <div className="podcast-copy">
+              <div className="section-kicker">{language === "id" ? "PODCAST TIM EDITORIAL" : language === "fr" ? "LE PODCAST DE L’ÉQUIPE ÉDITORIALE" : "THE EDITORIAL TEAM PODCAST"}</div>
+              <h2 id="podcast-title">{language === "id" ? "Melihat ke depan, bersama-sama." : language === "fr" ? "Regarder vers l’avenir, ensemble." : "Looking ahead, together."}</h2>
+              <p>{language === "id" ? "Dalam episode contoh ini, pimpinan tim berbagi prioritas, peluang, dan rencana untuk tahun mendatang." : language === "fr" ? "Dans cet épisode fictif, la direction de l’équipe partage ses priorités, ses perspectives et ses projets pour l’année à venir." : "In this sample episode, our team lead looks ahead to the priorities, opportunities and plans shaping the year to come."}</p>
+              <div className="podcast-meta"><span>{language === "id" ? "PEMBICARA" : language === "fr" ? "INTERVENANT·E" : "GUEST"}</span><strong>{language === "id" ? "Pimpinan tim editorial" : language === "fr" ? "Responsable de l’équipe éditoriale" : "Editorial team lead"}</strong><i/> <span>{language === "id" ? "EPISODE CONTOH" : language === "fr" ? "ÉPISODE DÉMO" : "SAMPLE EPISODE"}</span></div>
+              <details className="podcast-details">
+                <summary>{language === "id" ? "Lihat ringkasan episode" : language === "fr" ? "Voir le résumé de l’épisode" : "View episode outline"}</summary>
+                <ul>
+                  <li>{language === "id" ? "Apa yang ingin kita capai tahun depan" : language === "fr" ? "Ce que nous souhaitons accomplir l’an prochain" : "What we want to achieve next year"}</li>
+                  <li>{language === "id" ? "Prioritas editorial dan cara kerja yang lebih baik" : language === "fr" ? "Les priorités éditoriales et de meilleures façons de travailler" : "Editorial priorities and better ways of working"}</li>
+                  <li>{language === "id" ? "Peluang untuk berkolaborasi lintas wilayah" : language === "fr" ? "Les possibilités de collaboration entre régions" : "Opportunities to collaborate across regions"}</li>
+                </ul>
+              </details>
+              <p className="podcast-note">{language === "id" ? "Audio contoh belum tersedia. Rekaman asli akan menampilkan pimpinan tim." : language === "fr" ? "Aucun fichier audio de démonstration pour le moment. L’enregistrement final mettra en vedette la direction de l’équipe." : "Demo audio is not available yet. The final recording will feature the team lead."}</p>
+            </div>
+            <div className="podcast-art" aria-hidden="true">
+              <div className="podcast-art-orbit"/>
+              <div className="podcast-cover"><span>MSC</span><strong>POD<br/>CAST</strong><small>{language === "id" ? "MELANGKAH KE DEPAN" : language === "fr" ? "CAP SUR L’AVENIR" : "THE YEAR AHEAD"}</small></div>
+              <div className="podcast-wave"><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/><span/></div>
+              <span className="podcast-sample">{language === "id" ? "EPISODE CONTOH" : language === "fr" ? "ÉPISODE DÉMO" : "SAMPLE EPISODE"}</span>
+            </div>
+          </section>
+
           <section className="chapters section-wrap">
             <div className="section-heading"><div><div className="section-kicker">{t("EXPLORE THE EXPERIENCE")}</div><h2>{t("Six chapters.")}<br/>{t("One team story.")}</h2></div><p>{language === "id" ? "Telusuri pencapaian, lihat proses di balik karya, dan rayakan orang-orang yang mewujudkannya." : language === "fr" ? "Découvrez les temps forts, le travail accompli et les personnes qui l’ont rendu possible." : "Move through the highlights, see the work behind them and celebrate the people who made it possible."}</p></div>
             <div className="chapter-grid">
