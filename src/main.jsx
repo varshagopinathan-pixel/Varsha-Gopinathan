@@ -169,7 +169,7 @@ function App() {
         <div className="top-actions">
           <label className="language-control"><span className="sr-only">Choose language</span><select aria-label="Choose language" value={language} onChange={e=>setLanguage(e.target.value)}><option value="en">English</option><option value="id">Bahasa Indonesia</option><option value="fr">Français</option></select></label>
           <button className="view-toggle" onClick={() => setMobileView(v => !v)}><Monitor size={16}/><span>{mobileView ? "Desktop view" : "Phone preview"}</span></button>
-          <button className="icon-btn menu-btn" onClick={() => setMenuOpen(v => !v)} aria-label="Menu">{menuOpen ? <X/> : <Menu/>}</button>
+          <button className="icon-btn menu-btn" onClick={() => setMenuOpen(v => !v)} aria-label={t("Menu")}>{menuOpen ? <X/> : <Menu/>}</button>
         </div>
       </header>
 
@@ -179,7 +179,7 @@ function App() {
             <div className="hero-copy">
               <div className="eyebrow"><span className="eyebrow-dot"/> A YEAR IN REVIEW</div>
               <h1>One team.<br/><em>A world of work.</em></h1>
-              <p className="hero-lede">A year of ideas, craft and collaboration — told by the people who made it happen.</p>
+              <p className="hero-lede">{language === "id" ? "Setahun penuh gagasan, keahlian, dan kolaborasi — diceritakan oleh orang-orang yang mewujudkannya." : language === "fr" ? "Une année d’idées, de savoir-faire et de collaboration, racontée par celles et ceux qui l’ont rendue possible." : "A year of ideas, craft and collaboration — told by the people who made it happen."}</p>
               <div className="hero-actions">
                 <button className="btn btn-primary" onClick={() => openChapter("highlights")}>{t("Explore the year")} <ArrowRight size={17}/></button>
                 <span className="hero-note">{t("Six chapters · One shared story")}</span>
@@ -202,9 +202,9 @@ function App() {
           </section>
 
           <section className="chapters section-wrap">
-            <div className="section-heading"><div><div className="section-kicker">{t("EXPLORE THE EXPERIENCE")}</div><h2>{t("Six chapters.")}<br/>{t("One team story.")}</h2></div><p>Move through the highlights, see the work behind them and celebrate the people who made it possible.</p></div>
+            <div className="section-heading"><div><div className="section-kicker">{t("EXPLORE THE EXPERIENCE")}</div><h2>{t("Six chapters.")}<br/>{t("One team story.")}</h2></div><p>{language === "id" ? "Telusuri pencapaian, lihat proses di balik karya, dan rayakan orang-orang yang mewujudkannya." : language === "fr" ? "Découvrez les temps forts, le travail accompli et les personnes qui l’ont rendu possible." : "Move through the highlights, see the work behind them and celebrate the people who made it possible."}</p></div>
             <div className="chapter-grid">
-              {chapters.map((chapter) => {
+              {chapterList.map((chapter) => {
                 const Icon = chapter.icon;
                 return <button className="chapter-card" key={chapter.id} onClick={() => openChapter(chapter.id)}>
                   <div className="card-top"><span>{chapter.number}</span><Icon size={21}/></div>
@@ -251,7 +251,7 @@ function ContributionWall({ t, moments, name, setName, kind, setKind, message, s
       <label>{t("Your moment")}<textarea value={message} onChange={e=>setMessage(e.target.value)} placeholder="What will you remember about this year?" rows="3" required/></label>
       <button className="btn btn-primary" type="submit">{t("Add to the wall")} <ArrowRight size={16}/></button>
     </form>
-    <div className="moments-list">{moments.length ? moments.map((m,i)=><article className="moment-card" key={m.date || i}><div className="moment-mark"><Quote size={19}/></div><div><span>{m.type}</span><p>{m.message}</p><small>{m.name}</small></div></article>) : <div className="empty-wall">Your team's moments will appear here.</div>}</div>
+    <div className="moments-list" aria-live="polite" aria-relevant="additions text">{moments.length ? moments.map((m,i)=><article className="moment-card" key={m.date || i}><div className="moment-mark"><Quote size={19}/></div><div><span>{m.type}</span><p>{m.message}</p><small>{m.name}</small></div></article>) : <div className="empty-wall">Your team's moments will appear here.</div>}</div>
   </section>;
 }
 
