@@ -66,8 +66,8 @@ const chapters = [
 
 
 const labels = {
-  id: {"Home":"Beranda","Contribution wall":"Dinding kontribusi","Team credits":"Kredit tim","Phone preview":"Pratinjau ponsel","Desktop view":"Tampilan desktop","A YEAR IN REVIEW":"KILASAN SETAHUN","Explore the year":"Jelajahi perjalanan tahun ini","Six chapters · One shared story":"Enam bab · Satu cerita bersama","SCROLL TO EXPLORE":"GULIR UNTUK MENJELAJAHI","THE STORY OF OUR YEAR":"CERITA TAHUN KAMI","EXPLORE THE EXPERIENCE":"JELAJAHI PENGALAMAN","Six chapters.":"Enam bab.","One team story.":"Satu cerita tim.","Open chapter":"Buka bab","THE PEOPLE MAKE THE STORY":"ORANG-ORANG YANG MEMBENTUK CERITA","Every piece of work":"Setiap karya","has a story behind it.":"memiliki cerita di baliknya.","Meet the team":"Temui tim","All chapters":"Semua bab","Present this chapter":"Presentasikan bab ini","THE HEADLINE":"POIN UTAMA","THE STORY":"CERITA","MAKE IT REAL":"WUJUDKAN","Previous":"Sebelumnya","Next chapter":"Bab berikutnya","ADD YOUR VOICE":"Sampaikan suara Anda","Leave a moment.":"Bagikan momen.","Make it part of the story.":"Jadikan bagian dari cerita.","Your name":"Nama Anda","Moment type":"Jenis momen","Your moment":"Momen Anda","Add to the wall":"Tambahkan ke dinding","Exit presentation":"Keluar dari presentasi"},
-  fr: {"Home":"Accueil","Contribution wall":"Mur des contributions","Team credits":"Remerciements à l’équipe","Phone preview":"Aperçu mobile","Desktop view":"Vue ordinateur","A YEAR IN REVIEW":"RÉTROSPECTIVE DE L’ANNÉE","Explore the year":"Explorer l’année","Six chapters · One shared story":"Six chapitres · Une histoire commune","SCROLL TO EXPLORE":"FAITES DÉFILER POUR EXPLORER","THE STORY OF OUR YEAR":"L’HISTOIRE DE NOTRE ANNÉE","EXPLORE THE EXPERIENCE":"EXPLORER L’EXPÉRIENCE","Six chapters.":"Six chapitres.","One team story.":"Une histoire d’équipe.","Open chapter":"Ouvrir le chapitre","THE PEOPLE MAKE THE STORY":"LES PERSONNES FONT L’HISTOIRE","Every piece of work":"Chaque réalisation","has a story behind it.":"a une histoire à raconter.","Meet the team":"Rencontrer l’équipe","All chapters":"Tous les chapitres","Present this chapter":"Présenter ce chapitre","THE HEADLINE":"À RETENIR","THE STORY":"L’HISTOIRE","MAKE IT REAL":"EN PRATIQUE","Previous":"Précédent","Next chapter":"Chapitre suivant","ADD YOUR VOICE":"PRENEZ LA PAROLE","Leave a moment.":"Partagez un moment.","Make it part of the story.":"Faites-en partie de l’histoire.","Your name":"Votre nom","Moment type":"Type de contribution","Your moment":"Votre contribution","Add to the wall":"Ajouter au mur","Exit presentation":"Quitter la présentation"}
+  id: {"Home":"Beranda","Contribution wall":"Dinding kontribusi","Team credits":"Kredit tim","Phone preview":"Pratinjau ponsel","Desktop view":"Tampilan desktop","A YEAR IN REVIEW":"KILASAN SETAHUN","One team.":"Satu tim.","A world of work.":"Dunia karya.","THE WORK":"KARYA","THE CRAFT":"KEAHLIAN","THE PEOPLE":"ORANG-ORANG","ONE":"SATU","TEAM":"TIM","A WORLD OF WORK":"DUNIA KARYA","Look at what we achieved.":"Lihat apa yang telah kita capai.","Look at what it took.":"Lihat upaya di baliknya.","And look at what we did together. This experience brings the work, the craft and the people into one place.":"Dan lihat apa yang kita capai bersama. Pengalaman ini menyatukan karya, keahlian, dan orang-orang di baliknya.","GLOBAL EDITORIAL TEAM · ANNUAL EXPERIENCE":"TIM EDITORIAL GLOBAL · PENGALAMAN TAHUNAN","ONE TEAM. A WORLD OF WORK.":"SATU TIM. DUNIA KARYA.","Explore the year":"Jelajahi perjalanan tahun ini","Six chapters · One shared story":"Enam bab · Satu cerita bersama","SCROLL TO EXPLORE":"GULIR UNTUK MENJELAJAHI","THE STORY OF OUR YEAR":"CERITA TAHUN KAMI","EXPLORE THE EXPERIENCE":"JELAJAHI PENGALAMAN","Six chapters.":"Enam bab.","One team story.":"Satu cerita tim.","Open chapter":"Buka bab","THE PEOPLE MAKE THE STORY":"ORANG-ORANG YANG MEMBENTUK CERITA","Every piece of work":"Setiap karya","has a story behind it.":"memiliki cerita di baliknya.","Meet the team":"Temui tim","All chapters":"Semua bab","Present this chapter":"Presentasikan bab ini","THE HEADLINE":"POIN UTAMA","THE STORY":"CERITA","MAKE IT REAL":"WUJUDKAN","Previous":"Sebelumnya","Next chapter":"Bab berikutnya","ADD YOUR VOICE":"Sampaikan suara Anda","Leave a moment.":"Bagikan momen.","Make it part of the story.":"Jadikan bagian dari cerita.","Your name":"Nama Anda","Moment type":"Jenis momen","Your moment":"Momen Anda","Add to the wall":"Tambahkan ke dinding","Exit presentation":"Keluar dari presentasi"},
+  fr: {"Home":"Accueil","Contribution wall":"Mur des contributions","Team credits":"Remerciements à l’équipe","Phone preview":"Aperçu mobile","Desktop view":"Vue ordinateur","A YEAR IN REVIEW":"RÉTROSPECTIVE DE L’ANNÉE","One team.":"Une équipe.","A world of work.":"Un monde de réalisations.","THE WORK":"NOS RÉALISATIONS","THE CRAFT":"NOTRE SAVOIR-FAIRE","THE PEOPLE":"LES PERSONNES","ONE":"UNE","TEAM":"ÉQUIPE","A WORLD OF WORK":"UN MONDE DE RÉALISATIONS","Look at what we achieved.":"Voyons ce que nous avons accompli.","Look at what it took.":"Et tout ce qu’il a fallu pour y parvenir.","And look at what we did together. This experience brings the work, the craft and the people into one place.":"Et voyons ce que nous avons réalisé ensemble. Cette expérience réunit le travail, le savoir-faire et les personnes qui l’ont rendu possible.","GLOBAL EDITORIAL TEAM · ANNUAL EXPERIENCE":"ÉQUIPE ÉDITORIALE MONDIALE · RÉTROSPECTIVE ANNUELLE","ONE TEAM. A WORLD OF WORK.":"UNE ÉQUIPE. UN MONDE DE RÉALISATIONS.","Explore the year":"Explorer l’année","Six chapters · One shared story":"Six chapitres · Une histoire commune","SCROLL TO EXPLORE":"FAITES DÉFILER POUR EXPLORER","THE STORY OF OUR YEAR":"L’HISTOIRE DE NOTRE ANNÉE","EXPLORE THE EXPERIENCE":"EXPLORER L’EXPÉRIENCE","Six chapters.":"Six chapitres.","One team story.":"Une histoire d’équipe.","Open chapter":"Ouvrir le chapitre","THE PEOPLE MAKE THE STORY":"LES PERSONNES FONT L’HISTOIRE","Every piece of work":"Chaque réalisation","has a story behind it.":"a une histoire à raconter.","Meet the team":"Rencontrer l’équipe","All chapters":"Tous les chapitres","Present this chapter":"Présenter ce chapitre","THE HEADLINE":"À RETENIR","THE STORY":"L’HISTOIRE","MAKE IT REAL":"EN PRATIQUE","Previous":"Précédent","Next chapter":"Chapitre suivant","ADD YOUR VOICE":"PRENEZ LA PAROLE","Leave a moment.":"Partagez un moment.","Make it part of the story.":"Faites-en partie de l’histoire.","Your name":"Votre nom","Moment type":"Type de contribution","Your moment":"Votre contribution","Add to the wall":"Ajouter au mur","Exit presentation":"Quitter la présentation"}
 };
 
 
@@ -177,8 +177,8 @@ function App() {
         <main id="main-content" tabIndex="-1">
           <section className="hero">
             <div className="hero-copy">
-              <div className="eyebrow"><span className="eyebrow-dot"/> A YEAR IN REVIEW</div>
-              <h1>One team.<br/><em>A world of work.</em></h1>
+              <div className="eyebrow"><span className="eyebrow-dot"/> {t("A YEAR IN REVIEW")}</div>
+              <h1>{t("One team.")}<br/><em>{t("A world of work.")}</em></h1>
               <p className="hero-lede">{language === "id" ? "Setahun penuh gagasan, keahlian, dan kolaborasi — diceritakan oleh orang-orang yang mewujudkannya." : language === "fr" ? "Une année d’idées, de savoir-faire et de collaboration, racontée par celles et ceux qui l’ont rendue possible." : "A year of ideas, craft and collaboration — told by the people who made it happen."}</p>
               <div className="hero-actions">
                 <button className="btn btn-primary" onClick={() => openChapter("highlights")}>{t("Explore the year")} <ArrowRight size={17}/></button>
@@ -187,10 +187,10 @@ function App() {
             </div>
             <div className="hero-art" aria-label="Six chapters of one team story">
               <div className="hero-ring ring-one"/><div className="hero-ring ring-two"/>
-              <div className="orbit-label label-work">THE WORK</div>
-              <div className="orbit-label label-craft">THE CRAFT</div>
-              <div className="orbit-label label-people">THE PEOPLE</div>
-              <div className="hero-core"><span>ONE</span><strong>TEAM</strong><small>A WORLD OF WORK</small></div>
+              <div className="orbit-label label-work">{t("THE WORK")}</div>
+              <div className="orbit-label label-craft">{t("THE CRAFT")}</div>
+              <div className="orbit-label label-people">{t("THE PEOPLE")}</div>
+              <div className="hero-core"><span>{t("ONE")}</span><strong>{t("TEAM")}</strong><small>{t("A WORLD OF WORK")}</small></div>
               <span className="orbit-dot dot-a"/><span className="orbit-dot dot-b"/><span className="orbit-dot dot-c"/>
             </div>
             <div className="hero-bottom"><span>01 — 06</span><span>{t("SCROLL TO EXPLORE")} <ArrowDown size={14}/></span></div>
@@ -198,7 +198,7 @@ function App() {
 
           <section className="intro section-wrap">
             <div className="section-kicker">{t("THE STORY OF OUR YEAR")}</div>
-            <div className="intro-grid"><h2>Look at what we achieved.<br/><span>Look at what it took.</span></h2><p>And look at what we did together. This experience brings the work, the craft and the people into one place.</p></div>
+            <div className="intro-grid"><h2>{t("Look at what we achieved.")}<br/><span>{t("Look at what it took.")}</span></h2><p>{t("And look at what we did together. This experience brings the work, the craft and the people into one place.")}</p></div>
           </section>
 
           <section className="chapters section-wrap">
@@ -220,7 +220,7 @@ function App() {
       ) : (
         <ChapterPage chapter={current} chapters={chapterList} t={t} index={index} onBack={() => setActiveChapter(null)} onNext={nextChapter} onPrev={prevChapter} onPresent={() => setPresentation(true)} moments={moments} name={name} setName={setName} kind={kind} setKind={setKind} message={message} setMessage={setMessage} onAdd={addMoment}/>
       )}
-      <footer className="footer"><span>GLOBAL EDITORIAL TEAM · ANNUAL EXPERIENCE</span><span>ONE TEAM. A WORLD OF WORK.</span></footer>
+      <footer className="footer"><span>{t("GLOBAL EDITORIAL TEAM · ANNUAL EXPERIENCE")}</span><span>{t("ONE TEAM. A WORLD OF WORK.")}</span></footer>
     </div>
   );
 }
