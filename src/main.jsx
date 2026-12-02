@@ -70,6 +70,26 @@ const labels = {
   fr: {"Home":"Accueil","Contribution wall":"Mur des contributions","Team credits":"Remerciements à l’équipe","Phone preview":"Aperçu mobile","Desktop view":"Vue ordinateur","A YEAR IN REVIEW":"RÉTROSPECTIVE DE L’ANNÉE","Explore the year":"Explorer l’année","Six chapters · One shared story":"Six chapitres · Une histoire commune","SCROLL TO EXPLORE":"FAITES DÉFILER POUR EXPLORER","THE STORY OF OUR YEAR":"L’HISTOIRE DE NOTRE ANNÉE","EXPLORE THE EXPERIENCE":"EXPLORER L’EXPÉRIENCE","Six chapters.":"Six chapitres.","One team story.":"Une histoire d’équipe.","Open chapter":"Ouvrir le chapitre","THE PEOPLE MAKE THE STORY":"LES PERSONNES FONT L’HISTOIRE","Every piece of work":"Chaque réalisation","has a story behind it.":"a une histoire à raconter.","Meet the team":"Rencontrer l’équipe","All chapters":"Tous les chapitres","Present this chapter":"Présenter ce chapitre","THE HEADLINE":"À RETENIR","THE STORY":"L’HISTOIRE","MAKE IT REAL":"EN PRATIQUE","Previous":"Précédent","Next chapter":"Chapitre suivant","ADD YOUR VOICE":"PRENEZ LA PAROLE","Leave a moment.":"Partagez un moment.","Make it part of the story.":"Faites-en partie de l’histoire.","Your name":"Votre nom","Moment type":"Type de contribution","Your moment":"Votre contribution","Add to the wall":"Ajouter au mur","Exit presentation":"Quitter la présentation"}
 };
 
+
+const chapterCopy = {
+ id: [
+  {eyebrow:"PENCAPAIAN",title:"Apa yang berhasil kita wujudkan",description:"Hasil, tonggak pencapaian, dan kisah yang membentuk tahun kita.",metric:"Setahun penuh dampak",metricCaption:"Tambahkan pencapaian utama atau metrik portofolio yang telah disetujui.",storyTitle:"Perubahan di balik angka",story:"Tahun yang baik bukan sekadar daftar hasil. Tahun yang baik terlihat dari perubahan yang didukung oleh pekerjaan kita, orang-orang yang dijangkau, dan pertanyaan yang terbantu untuk dijawab.",contribution:"Kontribusi editorial",contributionText:"Tambahkan bagaimana tim editorial membantu membentuk, memperjelas, dan mengomunikasikan pekerjaan ini.",proof:"Tambahkan tautan laporan, cerita terbitan, contoh kampanye, atau cuplikan proyek yang telah disetujui."},
+  {eyebrow:"KARYA",title:"Apa yang kita hasilkan",description:"Laporan, cerita, kampanye, dan konten yang membawa gagasan ke publik.",metric:"Karya yang terlihat",metricCaption:"Tambahkan jumlah konten dan tonggak penerbitan yang telah disetujui.",storyTitle:"Dari brief hingga terbit",story:"Setiap karya melewati proses pertanyaan, riset, draf, tinjauan, dan penyempurnaan. Bab ini menampilkan ragam karya dan pemikiran di baliknya.",contribution:"Sepanjang proses konten",contributionText:"Tunjukkan bagaimana perencanaan, penyuntingan, pemeriksaan kualitas, dan koordinasi membantu tim menghasilkan konten yang jelas dan bermanfaat.",proof:"Tambahkan laporan, blog, artikel opini, penjelasan, halaman web, dan materi kampanye pilihan."},
+  {eyebrow:"KEAHLIAN",title:"Kualitas dan perbaikan",description:"Standar, sistem, dan keputusan kecil yang memperkuat keahlian kita.",metric:"Lebih baik sejak awal",metricCaption:"Tambahkan indikator kualitas, perbaikan proses, atau tonggak alur kerja.",storyTitle:"Pekerjaan di balik pekerjaan",story:"Kualitas sering terlihat dalam detail yang tidak pernah disadari pembaca. Bab ini menampilkan proses tersebut, mulai dari pertimbangan editorial hingga proses dan standar yang lebih konsisten.",contribution:"Keahlian editorial",contributionText:"Tambahkan contoh pengendalian kualitas, panduan gaya, aksesibilitas, dokumentasi proses, dan perbaikan alur kerja.",proof:"Tambahkan contoh sebelum dan sesudah, kutipan panduan gaya, daftar periksa, dan ringkasan kualitas yang disetujui."},
+  {eyebrow:"DI SELURUH DUNIA",title:"Kolaborasi global",description:"Rekan kerja, konteks, dan percakapan yang menghubungkan pekerjaan kita.",metric:"Satu tim, beragam konteks",metricCaption:"Tambahkan wilayah, kantor, atau tonggak kolaborasi yang telah disetujui.",storyTitle:"Bekerja lintas batas",story:"Pekerjaan kita menghubungkan orang-orang lintas kantor, zona waktu, dan konteks. Bab ini merayakan kolaborasi yang memperkuat hasil kerja.",contribution:"Merangkai cerita",contributionText:"Tunjukkan bagaimana rekan editorial bekerja bersama tim lintas wilayah untuk membangun konteks, menjaga konsistensi, dan menjangkau audiens.",proof:"Tambahkan contoh regional, kolaborasi tim, serta konten yang diterjemahkan atau disesuaikan secara lokal."},
+  {eyebrow:"MOMEN",title:"Hal yang akan kita kenang",description:"Momen membanggakan, pelajaran, kejutan, dan orang-orang yang membuat tahun ini berkesan.",metric:"Momen yang membekas",metricCaption:"Ajak tim menambahkan kenangan mereka di bawah ini.",storyTitle:"Setahun dari sudut pandang tim",story:"Pekerjaan hanya menceritakan sebagian kisah. Orang-orang yang mewujudkannya mengingat terobosan, kejutan, dan momen yang menyatukan tim.",contribution:"Momen Anda berarti",contributionText:"Bagikan momen membanggakan, pelajaran, kenangan tim, atau apresiasi. Prototipe ini hanya menyimpan entri di peramban ini.",proof:"Gunakan dinding kontribusi untuk menambahkan momen."},
+  {eyebrow:"PENUTUP",title:"Orang-orang di balik karya",description:"Ucapan terima kasih kepada orang-orang yang mewujudkannya.",metric:"Kita mewujudkannya bersama",metricCaption:"Tambahkan nama, peran, lokasi, dan foto yang telah disetujui sebelum peluncuran.",storyTitle:"Nama-nama di balik karya",story:"Setiap brief, penyuntingan, percakapan, dan pemeriksaan akhir melibatkan seseorang. Bab penutup ini mengapresiasi orang-orang yang membentuk perjalanan tahun ini.",contribution:"Terima kasih",contributionText:"Ganti teks sementara ini dengan kredit dan ucapan terima kasih tim yang telah disetujui.",proof:"Tambahkan foto, nama, peran, dan lokasi anggota tim yang telah disetujui."}
+ ],
+ fr: [
+  {eyebrow:"TEMPS FORTS",title:"Ce que nous avons rendu possible",description:"Les résultats, les étapes clés et les récits qui ont marqué notre année.",metric:"Une année d’impact",metricCaption:"Ajoutez la réalisation phare ou l’indicateur de portefeuille approuvé.",storyTitle:"Le changement derrière les chiffres",story:"Une année réussie ne se résume pas à une liste de réalisations. Elle se mesure aussi aux changements auxquels notre travail a contribué, aux personnes touchées et aux questions auxquelles il a aidé à répondre.",contribution:"Contribution éditoriale",contributionText:"Précisez comment l’équipe éditoriale a contribué à structurer, clarifier et présenter ce travail.",proof:"Ajoutez des liens vers des rapports approuvés, des articles publiés, des campagnes ou des exemples de projets."},
+  {eyebrow:"NOS RÉALISATIONS",title:"Ce que nous avons créé",description:"Les rapports, récits, campagnes et contenus qui ont donné vie aux idées.",metric:"Le travail en perspective",metricCaption:"Ajoutez les volumes de contenus et les étapes de publication approuvés.",storyTitle:"Du brief à la publication",story:"Chaque publication passe par des questions, des recherches, des versions successives, des relectures et des améliorations. Ce chapitre présente la diversité du travail et la réflexion qui l’accompagne.",contribution:"Tout au long du parcours éditorial",contributionText:"Montrez comment la planification, la révision, le contrôle qualité et la coordination ont permis de produire des contenus clairs et utiles.",proof:"Ajoutez une sélection de rapports, articles, tribunes, explications, pages web et supports de campagne."},
+  {eyebrow:"NOTRE SAVOIR-FAIRE",title:"Qualité et amélioration",description:"Les normes, les systèmes et les décisions qui ont renforcé notre savoir-faire.",metric:"Progresser par la méthode",metricCaption:"Ajoutez des indicateurs qualité, des améliorations de processus ou des étapes clés.",storyTitle:"Le travail derrière le travail",story:"La qualité se trouve souvent dans des détails que les lecteurs ne voient jamais. Ce chapitre met en lumière ce travail, du jugement éditorial à l’amélioration des processus et des normes.",contribution:"Le savoir-faire éditorial",contributionText:"Ajoutez des exemples de contrôle qualité, de guide de style, d’accessibilité, de documentation et d’amélioration des processus.",proof:"Ajoutez des exemples avant-après, des extraits du guide de style, des listes de contrôle et des résultats qualité approuvés."},
+  {eyebrow:"À TRAVERS LE MONDE",title:"Collaboration internationale",description:"Les collègues, les contextes et les échanges qui ont relié nos travaux.",metric:"Une équipe, plusieurs contextes",metricCaption:"Ajoutez les zones géographiques, bureaux ou étapes de collaboration approuvés.",storyTitle:"Travailler au-delà des frontières",story:"Notre travail relie des personnes de différents bureaux, fuseaux horaires et contextes. Ce chapitre célèbre la collaboration qui a renforcé nos réalisations.",contribution:"Relier les récits",contributionText:"Montrez comment les collègues éditoriaux ont travaillé avec les équipes régionales pour apporter du contexte, préserver la cohérence et toucher les publics.",proof:"Ajoutez des exemples régionaux, des collaborations et des contenus traduits ou adaptés aux contextes locaux."},
+  {eyebrow:"LES MOMENTS",title:"Ce dont nous nous souviendrons",description:"Les réussites, les enseignements, les surprises et les personnes qui ont marqué l’année.",metric:"Les moments qui restent",metricCaption:"Invitez l’équipe à partager ses souvenirs ci-dessous.",storyTitle:"Une année racontée par celles et ceux qui l’ont vécue",story:"Le travail ne raconte qu’une partie de l’histoire. Les personnes qui l’ont réalisé se souviennent des avancées, des imprévus et des moments qui ont rapproché l’équipe.",contribution:"Votre moment compte",contributionText:"Partagez une réussite, un enseignement, un souvenir d’équipe ou un remerciement. Dans ce prototype, les contributions restent dans ce navigateur.",proof:"Utilisez le mur des contributions pour ajouter un moment."},
+  {eyebrow:"POUR CONCLURE",title:"Les personnes derrière le travail",description:"Un hommage aux personnes qui ont rendu tout cela possible.",metric:"C’est une réussite collective",metricCaption:"Ajoutez les noms, fonctions, lieux et photos approuvés avant le lancement.",storyTitle:"Les noms derrière les réalisations",story:"Derrière chaque brief, révision, échange et vérification finale, il y a une personne. Ce dernier chapitre rend hommage à celles et ceux qui ont façonné l’année.",contribution:"Avec nos remerciements",contributionText:"Remplacez ce texte provisoire par les crédits et remerciements approuvés de l’équipe.",proof:"Ajoutez les portraits, noms, fonctions et lieux approuvés des membres de l’équipe."}
+ ]
+};
+
 const momentsSeed = [
   { name: "Editorial team", type: "Proud moment", message: "Add a shared team moment here when the group has approved it." }
 ];
@@ -77,6 +97,7 @@ const momentsSeed = [
 function App() {
   const [language, setLanguage] = useState(() => localStorage.getItem("editorial-language") || "en");
   const t = (value) => labels[language]?.[value] || value;
+  const chapterList = chapters.map((chapter,i)=>({...chapter,...(chapterCopy[language]?.[i] || {})}));
   useEffect(() => { localStorage.setItem("editorial-language", language); document.documentElement.lang = language; }, [language]);
   const [activeChapter, setActiveChapter] = useState(null);
   const [presentation, setPresentation] = useState(false);
@@ -91,8 +112,8 @@ function App() {
   });
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const index = activeChapter ? chapters.findIndex(c => c.id === activeChapter) : 0;
-  const current = activeChapter ? chapters[index] : chapters[0];
+  const index = activeChapter ? chapterList.findIndex(c => c.id === activeChapter) : 0;
+  const current = activeChapter ? chapterList[index] : chapterList[0];
 
   useEffect(() => {
     const onKey = (event) => {
@@ -130,7 +151,7 @@ function App() {
   }
 
   if (presentation && activeChapter) {
-    return <Presentation chapter={current} index={index} onNext={nextChapter} onPrev={prevChapter} onExit={() => setPresentation(false)} onSelect={openChapter} />;
+    return <Presentation chapter={current} chapters={chapterList} t={t} index={index} onNext={nextChapter} onPrev={prevChapter} onExit={() => setPresentation(false)} onSelect={openChapter} />;
   }
 
   return (
@@ -197,14 +218,14 @@ function App() {
           <section className="closing-band"><div className="section-kicker">{t("THE PEOPLE MAKE THE STORY")}</div><h2>{t("Every piece of work")}<br/>{t("has a story behind it.")}</h2><button className="btn btn-light" onClick={() => openChapter("people")}>{t("Meet the team")} <ArrowRight size={17}/></button></section>
         </main>
       ) : (
-        <ChapterPage chapter={current} t={t} index={index} onBack={() => setActiveChapter(null)} onNext={nextChapter} onPrev={prevChapter} onPresent={() => setPresentation(true)} moments={moments} name={name} setName={setName} kind={kind} setKind={setKind} message={message} setMessage={setMessage} onAdd={addMoment}/>
+        <ChapterPage chapter={current} chapters={chapterList} t={t} index={index} onBack={() => setActiveChapter(null)} onNext={nextChapter} onPrev={prevChapter} onPresent={() => setPresentation(true)} moments={moments} name={name} setName={setName} kind={kind} setKind={setKind} message={message} setMessage={setMessage} onAdd={addMoment}/>
       )}
       <footer className="footer"><span>GLOBAL EDITORIAL TEAM · ANNUAL EXPERIENCE</span><span>ONE TEAM. A WORLD OF WORK.</span></footer>
     </div>
   );
 }
 
-function ChapterPage({ chapter, t, index, onBack, onNext, onPrev, onPresent, moments, name, setName, kind, setKind, message, setMessage, onAdd }) {
+function ChapterPage({ chapter, chapters: chapterItems, t, index, onBack, onNext, onPrev, onPresent, moments, name, setName, kind, setKind, message, setMessage, onAdd }) {
   const Icon = chapter.icon;
   return <main className="chapter-page">
     <div className="chapter-toolbar"><button className="back-link" onClick={onBack}><ArrowLeft size={16}/> All chapters</button><span>CHAPTER {chapter.number} / 06</span><button className="btn btn-outline" onClick={onPresent}><Play size={15}/> Present this chapter</button></div>
@@ -218,7 +239,7 @@ function ChapterPage({ chapter, t, index, onBack, onNext, onPrev, onPresent, mom
       {chapter.id === "moments" ? <ContributionWall t={t} moments={moments} name={name} setName={setName} kind={kind} setKind={setKind} message={message} setMessage={setMessage} onAdd={onAdd}/> : null}
       {chapter.id === "people" ? <div className="credits-placeholder"><div className="credits-stamp">WITH<br/>THANKS</div><div><h2>The people behind every detail.</h2><p>{chapter.proof}</p><div className="placeholder-pills"><span>Name</span><span>Role</span><span>Location</span><span>Portrait</span></div></div></div> : <div className="proof-panel"><div className="proof-icon"><Sparkles/></div><div><div className="section-kicker">{t("MAKE IT REAL")}</div><p>{chapter.proof}</p></div></div>}
     </section>
-    <div className="chapter-pagination"><button onClick={onPrev} disabled={index===0}><ArrowLeft size={16}/> Previous</button><div className="progress-dots">{chapters.map((c,i)=><span key={c.id} className={i===index?"active":""}/>)}</div><button onClick={onNext} disabled={index===chapters.length-1}>{t("Next chapter")} <ArrowRight size={16}/></button></div>
+    <div className="chapter-pagination"><button onClick={onPrev} disabled={index===0}><ArrowLeft size={16}/> Previous</button><div className="progress-dots">{chapterItems.map((c,i)=><span key={c.id} className={i===index?"active":""}/>)}</div><button onClick={onNext} disabled={index===chapters.length-1}>{t("Next chapter")} <ArrowRight size={16}/></button></div>
   </main>;
 }
 
@@ -234,11 +255,11 @@ function ContributionWall({ t, moments, name, setName, kind, setKind, message, s
   </section>;
 }
 
-function Presentation({ chapter, t, index, onNext, onPrev, onExit }) {
+function Presentation({ chapter, chapters: chapterItems, t, index, onNext, onPrev, onExit }) {
   return <div className="presentation">
     <header><div className="brand"><span className="brand-mark">M</span><span>GLOBAL EDITORIAL TEAM <small>ANNUAL EXPERIENCE</small></span></div><button className="present-exit" onClick={onExit}><X size={16}/> Exit presentation</button></header>
     <div className="present-body"><div className="present-index">CHAPTER {chapter.number} <span>—</span> 06</div><div className="present-layout"><div><div className="eyebrow"><span className="eyebrow-dot"/>{chapter.eyebrow}</div><h1>{chapter.title}</h1><p className="present-lede">{chapter.description}</p></div><div className="present-side"><div className="section-kicker">THE HEADLINE</div><h2>{chapter.metric}</h2><p>{chapter.metricCaption}</p><div className="present-divider"/><div className="section-kicker">{chapter.contribution}</div><p>{chapter.contributionText}</p></div></div><div className="present-story"><div className="section-kicker">THE STORY</div><h2>{chapter.storyTitle}</h2><p>{chapter.story}</p></div></div>
-    <footer className="present-controls"><button onClick={onPrev} disabled={index===0}><ArrowLeft/> Previous</button><div className="present-progress">{chapters.map((c,i)=><span key={c.id} className={i===index?"active":""}/>)}</div><button onClick={onNext} disabled={index===chapters.length-1}>Next <ArrowRight/></button></footer>
+    <footer className="present-controls"><button onClick={onPrev} disabled={index===0}><ArrowLeft/> Previous</button><div className="present-progress">{chapterItems.map((c,i)=><span key={c.id} className={i===index?"active":""}/>)}</div><button onClick={onNext} disabled={index===chapters.length-1}>Next <ArrowRight/></button></footer>
   </div>;
 }
 
