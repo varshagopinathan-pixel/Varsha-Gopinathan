@@ -216,6 +216,7 @@ function App() {
                 </ul>
               </details>
               <p className="podcast-note">{language === "id" ? "Audio contoh belum tersedia. Rekaman asli akan menampilkan pimpinan tim." : language === "fr" ? "Aucun fichier audio de démonstration pour le moment. L’enregistrement final mettra en vedette la direction de l’équipe." : "Demo audio is not available yet. The final recording will feature the team lead."}</p>
+              <a className="podcast-reference" href="https://www.microsave.net/2022/08/04/the-central-bank-digital-currency-cbdc-and-its-value-to-the-economy/" target="_blank" rel="noreferrer">{language === "id" ? "Lihat contoh podcast MSC" : language === "fr" ? "Voir un exemple de podcast MSC" : "View MSC podcast example"} <ArrowRight size={14}/></a>
             </div>
             <div className="podcast-art" aria-hidden="true">
               <div className="podcast-art-orbit"/>
