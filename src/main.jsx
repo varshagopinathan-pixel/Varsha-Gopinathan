@@ -175,19 +175,11 @@ function App() {
 
       {!activeChapter ? (
         <>
-        <section className="kmm-video-intro" aria-labelledby="kmm-video-title">
-          <div className="kmm-video-copy">
-            <div className="section-kicker">{language === "id" ? "KENALI TIM KMM" : language === "fr" ? "DÉCOUVREZ L’ÉQUIPE KMM" : "MEET THE KMM TEAM"}</div>
-            <h1 id="kmm-video-title">{language === "id" ? "Pengetahuan, pemasaran, dan dampak — bersama." : language === "fr" ? "Connaissances, marketing et impact — ensemble." : "Knowledge, marketing and impact — together."}</h1>
-            <p>{language === "id" ? "Kenali tim Knowledge Management and Marketing serta cara kami berbagi pengetahuan, membentuk cerita, dan mendukung dampak MSC." : language === "fr" ? "Découvrez l’équipe Knowledge Management and Marketing et comment elle partage les connaissances, construit des récits et contribue à l’impact de MSC." : "Meet the Knowledge Management and Marketing team and discover how we share knowledge, shape stories and support MSC’s impact."}</p>
-          </div>
-          <div className="kmm-video-frame">
-            <video controls playsInline preload="metadata" aria-label={language === "id" ? "Video pengenalan tim KMM" : language === "fr" ? "Vidéo de présentation de l’équipe KMM" : "KMM team introduction video"}>
-              <source src="/ATM%20Introduction.mp4" type="video/mp4"/>
-              {language === "id" ? "Browser Anda tidak mendukung pemutaran video." : language === "fr" ? "Votre navigateur ne prend pas en charge la lecture vidéo." : "Your browser does not support video playback."}
-            </video>
-          </div>
-          <p className="kmm-video-caption">{language === "id" ? "Video pengenalan tim KMM" : language === "fr" ? "Vidéo de présentation de l’équipe KMM" : "KMM team introduction"}</p>
+        <section className="kmm-video-banner" aria-label={language === "id" ? "Video pengenalan KMM" : language === "fr" ? "Vidéo de présentation KMM" : "KMM introduction video"}>
+          <video controls playsInline preload="metadata" aria-label={language === "id" ? "Video pengenalan KMM" : language === "fr" ? "Vidéo de présentation KMM" : "KMM introduction video"}>
+            <source src="/ATM%20Introduction.mp4" type="video/mp4"/>
+            {language === "id" ? "Browser Anda tidak mendukung pemutaran video." : language === "fr" ? "Votre navigateur ne prend pas en charge la lecture vidéo." : "Your browser does not support video playback."}
+          </video>
         </section>
         <main id="main-content" tabIndex="-1">
           <section className="hero">
