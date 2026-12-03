@@ -83,3 +83,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .kmm-video-frame video{display:block;width:100%;height:auto;max-height:420px;aspect-ratio:16/9;object-fit:contain;background:#172A58}
 .kmm-video-caption{grid-column:2;margin:-18px 0 0;color:#E6E7E8;font-size:12px}
 @media(max-width:820px){.kmm-video-intro{grid-template-columns:1fr;padding:34px 22px;gap:20px}.kmm-video-caption{grid-column:1;margin:-12px 0 0}.kmm-video-frame video{max-height:none}}
+
+
+/* KMM introduction video as a clean full-width banner */
+.kmm-video-banner{width:100%;margin:0;padding:0;background:#284181;line-height:0;overflow:hidden}
+.kmm-video-banner video{display:block;width:100%;height:auto;max-height: min(72vw, 680px);object-fit:contain;object-position:center;background:#284181}
+@media(max-width:820px){.kmm-video-banner video{max-height:none}}
