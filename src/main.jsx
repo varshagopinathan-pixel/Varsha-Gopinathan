@@ -174,6 +174,7 @@ function App() {
       </header>
 
       {!activeChapter ? (
+        <>
         <section className="kmm-video-intro" aria-labelledby="kmm-video-title">
           <div className="kmm-video-copy">
             <div className="section-kicker">{language === "id" ? "KENALI TIM KMM" : language === "fr" ? "DÉCOUVREZ L’ÉQUIPE KMM" : "MEET THE KMM TEAM"}</div>
@@ -256,6 +257,7 @@ function App() {
 
           <section className="closing-band"><div className="section-kicker">{t("THE PEOPLE MAKE THE STORY")}</div><h2>{t("Every piece of work")}<br/>{t("has a story behind it.")}</h2><button className="btn btn-light" onClick={() => openChapter("people")}>{t("Meet the team")} <ArrowRight size={17}/></button></section>
         </main>
+        </>
       ) : (
         <ChapterPage chapter={current} chapters={chapterList} t={t} index={index} onBack={() => setActiveChapter(null)} onNext={nextChapter} onPrev={prevChapter} onPresent={() => setPresentation(true)} moments={moments} name={name} setName={setName} kind={kind} setKind={setKind} message={message} setMessage={setMessage} onAdd={addMoment}/>
       )}
